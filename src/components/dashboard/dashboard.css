@@ -1,0 +1,95 @@
+.container {
+  margin-left: 19%;
+  padding: 20px;
+  background-color: #ededed54;
+}
+
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  line-height: 2;
+}
+.content {
+  display: flex;
+}
+p span {
+  color: green;
+}
+.img {
+  height: 50px;
+  width: 50px;
+  text-align: center;
+  margin-left: 35px;
+  background: #e5e4ff;
+  border-radius: 10px;
+}
+.img span {
+  position: relative;
+  font-size: 30px;
+  color: #8280ff;
+}
+.org {
+  background-color: #fff3d6;
+}
+.org span {
+  color: #fec53d;
+}
+.green {
+  background-color: #d9f7e8;
+}
+.green span {
+  color: #57dc99;
+}
+.red {
+  background-color: #ffded1;
+}
+.red span {
+  color: #ff9b75;
+}
+.chart {
+  padding: 20px;
+  margin-top: 40px;
+  background-color: #fff;
+}
+
+.chart img {
+  margin-top: 30px;
+  height: 200px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-left: 0;
+    padding: 15px;
+  }
+
+  .boxes {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .box {
+    width: 100%;
+  }
+
+  .content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .img {
+    margin-left: 0;
+  }
+
+  .chart img {
+    width: 100%;
+    height: auto;
+  }
+}
